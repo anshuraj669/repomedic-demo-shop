@@ -2,7 +2,7 @@
 
 A small storefront for BrewBox Coffee, built with React 18 and Vite. Form validation is powered by Zod 3.
 
-> This repository is the demo target for [RepoMedic](https://github.com/). It contains
+> This repository is the demo target for [RepoMedic](https://github.com/anshuraj669/repomedic). It contains
 > intentionally planted maintenance problems (an outdated major dependency, accessibility
 > violations and stale documentation) so the agents have real work to do.
 
