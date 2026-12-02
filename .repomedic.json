@@ -1,0 +1,5 @@
+{
+  "start": "npx vite preview --host 127.0.0.1 --port $PORT --strictPort",
+  "routes": ["/"],
+  "docs": ["README.md"]
+}
