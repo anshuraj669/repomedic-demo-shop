@@ -1,7 +1,7 @@
 :root {
   --ink: #1d1d1f;
-  --muted: #b8b8b8;
-  --accent: #c8a27a;
+  --muted: #737373;
+  --accent: #8a6a45;
   --bg: #ffffff;
 }
 * { box-sizing: border-box; }

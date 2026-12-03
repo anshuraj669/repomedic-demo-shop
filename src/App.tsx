@@ -9,8 +9,8 @@ export function App() {
     <div className="page">
       <div className="header">
         <div className="logo">BrewBox</div>
-        <a href="https://instagram.com" className="social">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <a href="https://instagram.com" className="social" aria-label="BrewBox on Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
             <rect x="3" y="3" width="18" height="18" rx="5" />
           </svg>
         </a>
